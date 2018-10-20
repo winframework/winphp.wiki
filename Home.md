@@ -1,1 +1,2 @@
-Welcome to the winphp wiki!
+Bem vindo à documentação do winPHP.
+Navegue pelas páginas no menu lateral.
