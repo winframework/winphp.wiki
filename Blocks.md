@@ -5,7 +5,7 @@
 
 ### Exemplos de Blocos
 
-```
+```php
 <?php echo (new Block('exemplo-de-bloco'))->toHtml(); ?>
 ```
 - Será exibido o template de: `app/templates/exemplo-de-bloco`;
