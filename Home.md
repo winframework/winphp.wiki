@@ -4,4 +4,4 @@ Bem vindo à documentação do winPHP.
 
 [Entenda a estrutura de arquivos e diretórios](https://github.com/winframework/winphp/wiki/2.-Estrutura-B%C3%A1sica-de-Diret%C3%B3rios)
 
-[Como criar uma página?](https://github.com/winframework/winphp/wiki/3.-Criando-Views)
+[Como criar uma página?](https://github.com/winframework/winphp/wiki/3.-Criando-uma-P%C3%A1gina)
