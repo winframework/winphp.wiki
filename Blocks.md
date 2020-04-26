@@ -8,7 +8,9 @@
 ```
 <?php echo (new Block('exemplo-de-bloco'))->toHtml(); ?>
 - Será exibido o template de: `app/templates/exemplo-de-bloco`;
+```
 --------
 
 <?= (new ExemploBlock())->toHtml(); ?>
 - Será exibido o bloco que está em `app/Blocks/ExemploBlock.php`;
+```
