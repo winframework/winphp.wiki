@@ -11,7 +11,7 @@
 - Será exibido o template de: `app/templates/exemplo-de-bloco`;
 
 --------
-```
+```php
 <?= (new ExemploBlock())->toHtml(); ?>
 ```
 - Será exibido o bloco que está em `app/Blocks/ExemploBlock.php`;
